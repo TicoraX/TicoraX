@@ -91,7 +91,7 @@ Published under [Helx Systems](https://github.com/helx-systems).
 
 <div align="center">
 
-![GitHub stats](https://github-stats-extended.vercel.app/api?username=TicoraX&show_icons=true&hide_border=true&count_private=true&bg_color=0C0B0A&title_color=F2A65A&text_color=D9D2C9&icon_color=E8703A)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=TicoraX&show_icons=true&hide_border=true&count_private=true&bg_color=0C0B0A&title_color=F2A65A&text_color=D9D2C9&icon_color=E8703A&hide=stars&hide_rank=true)
 
 ![Streak](https://streak-stats.demolab.com?user=TicoraX&hide_border=true&background=0C0B0A&stroke=2A2320&ring=E8703A&fire=E8703A&currStreakNum=F2A65A&currStreakLabel=E8703A&sideNums=D9D2C9&sideLabels=B9AFA3&dates=8A7F73)
 
