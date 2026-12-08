@@ -37,10 +37,10 @@ Published under [Helx Systems](https://github.com/helx-systems).
 
 <div align="center">
 
-<a href="https://github.com/helx-systems/StackHelx"><img src="https://github-stats-extended.vercel.app/api/pin/?username=helx-systems&repo=StackHelx&theme=tokyonight&hide_border=true" alt="StackHelx" /></a>
-<a href="https://github.com/helx-systems/OrqueHelx"><img src="https://github-stats-extended.vercel.app/api/pin/?username=helx-systems&repo=OrqueHelx&theme=tokyonight&hide_border=true" alt="OrqueHelx" /></a>
-<a href="https://github.com/helx-systems/LuckHelx"><img src="https://github-stats-extended.vercel.app/api/pin/?username=helx-systems&repo=LuckHelx&theme=tokyonight&hide_border=true" alt="LuckHelx" /></a>
-<a href="https://github.com/helx-systems/OptiHelx"><img src="https://github-stats-extended.vercel.app/api/pin/?username=helx-systems&repo=OptiHelx&theme=tokyonight&hide_border=true" alt="OptiHelx" /></a>
+<a href="https://github.com/helx-systems/StackHelx"><img src="https://github-stats-extended.vercel.app/api/pin/?username=helx-systems&repo=StackHelx&hide_border=true&bg_color=0C0B0A&title_color=F2A65A&text_color=D9D2C9&icon_color=E8703A" alt="StackHelx" /></a>
+<a href="https://github.com/helx-systems/OrqueHelx"><img src="https://github-stats-extended.vercel.app/api/pin/?username=helx-systems&repo=OrqueHelx&hide_border=true&bg_color=0C0B0A&title_color=F2A65A&text_color=D9D2C9&icon_color=E8703A" alt="OrqueHelx" /></a>
+<a href="https://github.com/helx-systems/LuckHelx"><img src="https://github-stats-extended.vercel.app/api/pin/?username=helx-systems&repo=LuckHelx&hide_border=true&bg_color=0C0B0A&title_color=F2A65A&text_color=D9D2C9&icon_color=E8703A" alt="LuckHelx" /></a>
+<a href="https://github.com/helx-systems/OptiHelx"><img src="https://github-stats-extended.vercel.app/api/pin/?username=helx-systems&repo=OptiHelx&hide_border=true&bg_color=0C0B0A&title_color=F2A65A&text_color=D9D2C9&icon_color=E8703A" alt="OptiHelx" /></a>
 
 </div>
 
@@ -91,9 +91,9 @@ Published under [Helx Systems](https://github.com/helx-systems).
 
 <div align="center">
 
-![GitHub stats](https://github-stats-extended.vercel.app/api?username=TicoraX&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=TicoraX&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=TicoraX&show_icons=true&hide_border=true&count_private=true&bg_color=0C0B0A&title_color=F2A65A&text_color=D9D2C9&icon_color=E8703A)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=TicoraX&layout=compact&hide_border=true&bg_color=0C0B0A&title_color=F2A65A&text_color=D9D2C9)
 
-![Streak](https://streak-stats.demolab.com?user=TicoraX&theme=tokyonight&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=TicoraX&hide_border=true&background=0C0B0A&stroke=2A2320&ring=E8703A&fire=E8703A&currStreakNum=F2A65A&currStreakLabel=E8703A&sideNums=D9D2C9&sideLabels=B9AFA3&dates=8A7F73)
 
 </div>
