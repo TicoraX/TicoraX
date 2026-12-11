@@ -11,7 +11,7 @@
 )
 
 #section("Summary")
-Software developer in Medellín, studying Software Development at ITM. I build full-stack apps and developer tools: contract work on a client's booking platform, and open-source tools published on PyPI and GitHub. I write acceptance criteria before the code and verify my work with tests.
+Software developer in Medellín, studying Software Development Technology at ITM. I build full-stack apps and developer tools: contract work on a client's booking platform, and open-source tools published on PyPI and GitHub. I write acceptance criteria before the code and verify my work with tests.
 
 #section("Technical Skills")
 - *Languages*: Python, TypeScript, JavaScript, SQL, Bash.
@@ -92,7 +92,7 @@ Software developer in Medellín, studying Software Development at ITM. I build f
 #section("Education")
 #item(
   title: "Institución Universitaria ITM",
-  role: "Software Development",
+  role: "Software Development Technology",
   date: "In progress",
   location: "Medellín, Colombia",
   bullets: ()

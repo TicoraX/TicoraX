@@ -11,7 +11,7 @@
 )
 
 #section("Perfil")
-Desarrollador de software en Medellín, estudiante de Desarrollo de Software en el ITM. Construyo aplicaciones full-stack y herramientas para desarrolladores: trabajo por contrato en la plataforma de reservas de un cliente y herramientas de código abierto publicadas en PyPI y GitHub. Escribo los criterios de aceptación antes del código y verifico el trabajo con pruebas.
+Desarrollador de software en Medellín, estudiante de Tecnología en Desarrollo de Software en el ITM. Construyo aplicaciones full-stack y herramientas para desarrolladores: trabajo por contrato en la plataforma de reservas de un cliente y herramientas de código abierto publicadas en PyPI y GitHub. Escribo los criterios de aceptación antes del código y verifico el trabajo con pruebas.
 
 #section("Habilidades Técnicas")
 - *Lenguajes*: Python, TypeScript, JavaScript, SQL, Bash.
@@ -92,7 +92,7 @@ Desarrollador de software en Medellín, estudiante de Desarrollo de Software en 
 #section("Educación")
 #item(
   title: "Institución Universitaria ITM",
-  role: "Desarrollo de Software",
+  role: "Tecnología en Desarrollo de Software",
   date: "En curso",
   location: "Medellín, Colombia",
   bullets: ()
