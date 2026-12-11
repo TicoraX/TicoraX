@@ -3,7 +3,7 @@
 #show: resume.with(
   title: "Santiago Piedrahita Quintero - Curriculum Vitae",
   author: "Santiago Piedrahita Quintero",
-  location: "Medellin, Colombia",
+  location: "Medellín, Colombia",
   email: "santiagohelxsystem@gmail.com",
   linkedin: "linkedin.com/in/santiago-piedrahita-648742372",
   github: "github.com/TicoraX",
@@ -11,7 +11,7 @@
 )
 
 #section("Summary")
-Software developer in Medellín, studying Software Development at ITM. I build full-stack apps and developer tools: contract work on a client's booking platform, and open-source tools published on PyPI and GitHub. I write acceptance criteria before the code and back every claim with a test or a measurement.
+Software developer in Medellín, studying Software Development at ITM. I build full-stack apps and developer tools: contract work on a client's booking platform, and open-source tools published on PyPI and GitHub. I write acceptance criteria before the code and verify my work with tests.
 
 #section("Technical Skills")
 - *Languages*: Python, TypeScript, JavaScript, SQL, Bash.
@@ -26,7 +26,7 @@ Software developer in Medellín, studying Software Development at ITM. I build f
   title: "WineSpa",
   role: "Full-Stack Developer (Contract)",
   date: "July 2026 - August 2026",
-  location: "Medellin, Colombia (Remote)",
+  location: "Medellín, Colombia (Remote)",
   tech: "React, TypeScript, Express, PostgreSQL, Prisma, Docker",
   bullets: (
     "Fixed, optimized and extended the booking platform of a nail spa: booking by service, date and manicurist, a client portal and an admin panel, with no overlapping appointments in PostgreSQL. 32 PRs merged in 5 weeks.",
@@ -35,13 +35,14 @@ Software developer in Medellín, studying Software Development at ITM. I build f
 )
 
 #item(
-  title: "Synk",
-  role: "QA Intern",
-  date: "September 2026",
-  location: "Remote (United States)",
-  tech: "WebGL, Chromium, Performance Profiling",
+  title: "QA and Testing",
+  role: "Tester (Freelance)",
+  date: "Sept. 2026 - Nov. 2026",
+  location: "Remote",
+  tech: "Functional and exploratory testing, bug reporting, WebGL",
   bullets: (
-    "Profiled a browser-based 3D engine with 61 simultaneous entities, measuring 142.9 FPS on average and a 7.1 ms p95 frame time on Chromium.",
+    "Ran QA testing for Synk, a browser-based 3D engine.",
+    "During the last month of the semester, tested a range of classmates' projects: functional and exploratory testing, and bug reports for them to fix.",
   )
 )
 
@@ -49,37 +50,37 @@ Software developer in Medellín, studying Software Development at ITM. I build f
 
 #item(
   title: "StackHelx",
-  role: "Author",
+  role: "Creator",
   date: "2026",
   location: "github.com/helx-systems/StackHelx",
   tech: "Python, FastAPI, Starlette, Vanilla JS, MCP",
   bullets: (
     "Built and published on PyPI a local dev environment orchestrator: one config file and shx up assigns free ports and starts Docker, backend and frontend, with a reverse proxy, a web console and an MCP server for agents.",
-    "Wrote 502 tests that run against real OS sockets without mocks; CI runs them on Linux, macOS and Windows.",
+    "Wrote 450+ pytest tests and validated them with mutation testing (cosmic-ray); CI runs them on Linux, macOS and Windows.",
   )
 )
 
 #item(
   title: "OrqueHelx",
-  role: "Author",
-  date: "Sept. 2026 - Present",
+  role: "Creator",
+  date: "2026",
   location: "github.com/helx-systems/OrqueHelx",
-  tech: "Python, Hermes Agent, ACP, pytest",
+  tech: "Python, Hermes Agent, pytest",
   bullets: (
-    "Built a Hermes Agent plugin that lets one model delegate tasks to another on the user's own subscriptions (Claude, Codex, Antigravity, OpenCode); the model picks a route per call and the plugin never switches provider on its own.",
-    "Added a Hermes dashboard tab with measured quota per route and a live subagent tree, plus a pause that holds the conversation until the quota resets. 57 pytest tests against a real Hermes. Latest release: v0.3.0.",
+    "Built a Hermes Agent plugin that lets a model send subagents to the user's own subscriptions (Claude, Codex, Antigravity); the model picks a route per call and the plugin never switches provider on its own.",
+    "Listed in the Hermes Agent plugin catalog in NousResearch's repository (community tier). Tested with pytest against a real Hermes. Latest release: v0.3.0.",
   )
 )
 
 #item(
   title: "LuckHelx",
-  role: "Author",
+  role: "Creator",
   date: "2026",
   location: "github.com/helx-systems/LuckHelx",
   tech: "Next.js, Electron, SQLite, DeepSeek API, Vitest",
   bullets: (
     "Built a local desktop app where an LLM rates each task and the earned XP buys rewards the user defines; no accounts and no cloud backend.",
-    "Stored XP as integer hundredths with atomic, SQL-guarded updates so balances cannot go negative or double-spend, and clamped LLM ratings to 1-200 XP before they touch the balance. 289 Vitest tests passing.",
+    "Stored XP as integer hundredths with atomic, SQL-guarded updates so balances cannot go negative or double-spend, and clamped LLM ratings to 1-200 XP before they touch the balance. Covered by Vitest tests.",
   )
 )
 
@@ -93,6 +94,6 @@ Software developer in Medellín, studying Software Development at ITM. I build f
   title: "Institución Universitaria ITM",
   role: "Software Development",
   date: "In progress",
-  location: "Medellin, Colombia",
+  location: "Medellín, Colombia",
   bullets: ()
 )

@@ -45,10 +45,11 @@ Published under [Helx Systems](https://github.com/helx-systems).
 </div>
 
 - **StackHelx** — on PyPI. One file at the project root and `shx up` brings up ports, Docker, backend
-  and frontend. Ships an MCP server for agents. 502 tests against real OS sockets, CI on Linux, macOS
-  and Windows.
+  and frontend. Ships an MCP server for agents. 450+ pytest tests checked with mutation testing, CI on Linux,
+  macOS and Windows.
 - **OrqueHelx** — Hermes Agent plugin: one model delegates work to another on your own subscriptions
-  (Claude, Codex, Antigravity, OpenCode). When a quota runs out, you decide where the task goes.
+  (Claude, Codex, Antigravity). When a quota runs out, you decide where the task goes. Listed in the
+  Hermes Agent plugin catalog.
 - **LuckHelx** — tasks become XP and rewards. Integer-based XP and atomic SQLite transactions, so
   balances can't go negative or double-spend.
 - **OptiHelx** — Windows maintenance suite with dry-run mode on every destructive action.
