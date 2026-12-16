@@ -11,12 +11,10 @@
 )
 
 #section("Perfil")
-Estudiante de Tecnología en Desarrollo de Software en el ITM. Construyo herramientas para desarrolladores dirigiendo agentes de IA de varios proveedores. Yo defino qué se construye y verifico que funcione: especificación y criterios de aceptación, tareas del tamaño justo para probarlas, pruebas automáticas que compruebo con pruebas de mutación y revisión cruzada entre agentes. Tengo proyectos publicados en PyPI y en el catálogo de plugins de Hermes Agent.
+Estudiante de 6.º semestre de Tecnología en Desarrollo de Software en el ITM; busco práctica o trabajo junior remoto. Los agentes de IA escriben el código; yo escribo la especificación y los criterios de aceptación, parto el trabajo en tareas verificables, exijo pruebas y pongo a un agente a revisar lo que escribió otro. Tengo una herramienta publicada en PyPI y un plugin en el catálogo de Hermes Agent.
 
 #section("Habilidades")
-- *Método*: especificación antes del código, criterios de aceptación, pruebas automáticas validadas con pruebas de mutación, revisión de cada cambio por un agente distinto al que lo escribió, y un framework de trabajo propio documentado.
 - *Proyectos en*: Python, TypeScript y Rust.
-- *Estudiando*: diseño de sistemas y arquitectura de software.
 - *Herramientas*: Git, GitHub, GitHub Actions, Model Context Protocol (MCP).
 - *Idiomas*: español (nativo), inglés (C1).
 
@@ -24,39 +22,50 @@ Estudiante de Tecnología en Desarrollo de Software en el ITM. Construyo herrami
 
 #item(
   title: "WineSpa",
-  role: "Desarrollador Full-Stack (Contrato)",
+  role: "Desarrollo full-stack con agentes de IA (contrato)",
   date: "Julio 2026 - Agosto 2026",
   location: "Medellín, Colombia (Remoto)",
   tech: "React, TypeScript, Express, PostgreSQL",
   bullets: (
-    "Recibí la plataforma de reservas de un spa de uñas a medio construir y con muchas fallas visuales y de seguridad. Con agentes de IA llevé el ciclo completo: planeación, diseño, frontend, backend y QA.",
-    "La reestructuré y le agregué reserva por servicio, fecha y manicurista, portal de clientes y panel de administración. Reforcé el control de acceso por roles y corregí los hallazgos de un pentest. Cada cambio pasaba pruebas y la revisión de un segundo agente antes de entrar.",
+    "Recibí la plataforma de reservas de un spa de uñas a medio construir y dirigí con agentes su reestructuración: reserva por servicio, fecha y manicurista, portal de clientes y panel de administración.",
+    "Definí el control de acceso por roles y cerré los hallazgos de un pentest que corrí con Strix. Cada cambio entró con pruebas y la revisión de un segundo agente.",
   )
 )
 
 #item(
-  title: "QA y testing",
-  role: "Tester (freelance)",
+  title: "Synk (motor 3D en navegador)",
+  role: "Tester de QA (no remunerado)",
   date: "Sept. 2026 - Nov. 2026",
   location: "Remoto",
-  tech: "Pruebas funcionales y exploratorias, reporte de defectos, WebGL",
+  tech: "WebGL",
   bullets: (
-    "Hice pruebas de QA para Synk, un motor 3D en navegador.",
-    "En el último mes del semestre probé proyectos variados de compañeros: pruebas funcionales y exploratorias, y reporte de errores para su corrección.",
+    "Pruebas funcionales y exploratorias, con reporte de defectos.",
   )
 )
 
-#section("Proyectos de Código Abierto")
+#section("Proyectos")
 
 #item(
   title: "StackHelx",
   role: "Autor",
   date: "2026",
   location: "github.com/helx-systems/StackHelx",
-  tech: "Python, FastAPI, Starlette, Vanilla JS, MCP",
+  tech: "Python, FastAPI, MCP",
   bullets: (
-    "Construí y publiqué en PyPI un orquestador de entornos locales: un archivo de configuración y shx up asignan puertos libres y levantan Docker, backend y frontend, con proxy inverso, consola web y servidor MCP para agentes.",
-    "Más de 450 pruebas automáticas, validadas con pruebas de mutación; la integración continua las ejecuta en Linux, macOS y Windows.",
+    "Orquestador de entornos locales publicado en PyPI. Un archivo de configuración y shx up asignan puertos libres y levantan Docker, backend y frontend, con proxy inverso, consola web y servidor MCP.",
+    "Más de 450 pruebas; la integración continua las ejecuta en Linux, macOS y Windows.",
+  )
+)
+
+#item(
+  title: "SentiHelx",
+  role: "Autor",
+  date: "2026",
+  location: "en publicación",
+  tech: "Rust, MCP",
+  bullets: (
+    "Escáner de seguridad local para apps web propias, como CLI y servidor MCP. Solo escanea los objetivos que el usuario marcó como suyos, pide confirmación humana y oculta las credenciales en salidas y reportes. La severidad la fija un catálogo, no el LLM.",
+    "Más de 500 pruebas, con pruebas de mutación sobre autorización y manejo de credenciales.",
   )
 )
 
@@ -67,33 +76,20 @@ Estudiante de Tecnología en Desarrollo de Software en el ITM. Construyo herrami
   location: "github.com/helx-systems/OrqueHelx",
   tech: "Python, Hermes Agent",
   bullets: (
-    "Plugin de Hermes Agent que deja a un modelo delegar subagentes a las suscripciones propias del usuario (Claude, Codex, Antigravity); el modelo elige la ruta en cada llamada y el plugin nunca cambia de proveedor por su cuenta.",
-    "Publicado en el catálogo de plugins de Hermes Agent, en el repositorio de NousResearch (nivel community). Probado contra un Hermes real. Última versión: v0.3.0.",
-  )
-)
-
-#item(
-  title: "OptiHelx",
-  role: "Autor",
-  date: "2026",
-  location: "github.com/helx-systems/OptiHelx",
-  tech: "Node.js, React, Tauri, Electron",
-  bullets: (
-    "Suite de mantenimiento y optimización para Windows: limpieza de disco, programas de inicio, servicios, privacidad y actualizaciones. Corre como app de escritorio o en el navegador, sin nube ni telemetría.",
-    "Cada módulo escanea primero sin cambiar nada; las acciones destructivas se pueden simular antes (dry-run) y cada cambio aplicado queda registrado para revertirlo.",
+    "Plugin que deja a un modelo delegar subagentes a las suscripciones propias del usuario (Claude, Codex, Antigravity); el modelo elige la ruta en cada llamada.",
+    "Listado en el catálogo de plugins de Hermes Agent (NousResearch, nivel community). Probado contra un Hermes real. v0.3.0.",
   )
 )
 
 #section("Certificaciones")
 - *IA*: Claude Code 101, AI Fluency: Framework & Foundations *(Anthropic)*.
-- *Ciberseguridad*: Fortinet Certified Fundamentals (FCF), NSE 1, NSE 2 *(vigentes hasta mayo de 2028)*.
-- *Programación*: Python Essentials 1 y 2 *(Cisco Networking Academy)*.
+- *Ciberseguridad*: Fortinet Certified Fundamentals (FCF), NSE 1, NSE 2.
 
 #section("Educación")
 #item(
   title: "Institución Universitaria ITM",
   role: "Tecnología en Desarrollo de Software",
-  date: "En curso",
+  date: "6.º semestre; grado previsto 2027",
   location: "Medellín, Colombia",
   bullets: ()
 )

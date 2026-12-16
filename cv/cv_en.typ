@@ -11,12 +11,10 @@
 )
 
 #section("Summary")
-Software Development Technology student at ITM. I build developer tools by directing AI agents from several providers. I decide what gets built and verify that it works: specs and acceptance criteria, tasks sized so they can be tested, automated tests checked with mutation testing, and cross-review between agents. Projects published on PyPI and in the Hermes Agent plugin catalog.
+6th-semester Software Development Technology student at ITM, looking for an internship or a remote junior role. AI agents write the code; I write the spec and acceptance criteria, split the work into verifiable tasks, require tests and have one agent review what another wrote. I have a tool published on PyPI and a plugin in the Hermes Agent catalog.
 
 #section("Skills")
-- *Method*: specs before code, acceptance criteria, automated tests validated with mutation testing, every change reviewed by a different agent than the one that wrote it, and my own documented working framework.
 - *Projects in*: Python, TypeScript and Rust.
-- *Studying*: system design and software architecture.
 - *Tooling*: Git, GitHub, GitHub Actions, Model Context Protocol (MCP).
 - *Spoken languages*: Spanish (native), English (C1).
 
@@ -24,39 +22,50 @@ Software Development Technology student at ITM. I build developer tools by direc
 
 #item(
   title: "WineSpa",
-  role: "Full-Stack Developer (Contract)",
+  role: "Full-stack development with AI agents (Contract)",
   date: "July 2026 - August 2026",
   location: "Medellín, Colombia (Remote)",
   tech: "React, TypeScript, Express, PostgreSQL",
   bullets: (
-    "Took over a nail spa's booking platform half-built and full of visual and security bugs. With AI agents I ran the whole cycle: planning, design, frontend, backend and QA.",
-    "Restructured it and added booking by service, date and manicurist, a client portal and an admin panel. Hardened role-based access control and fixed the findings of a pentest. Every change had to pass tests and a second agent's review before it went in.",
+    "Took over a nail spa's half-built booking platform and directed its restructuring with agents: booking by service, date and manicurist, a client portal and an admin panel.",
+    "Defined role-based access control and closed the findings of a pentest I ran with Strix. Every change went in with tests and a second agent's review.",
   )
 )
 
 #item(
-  title: "QA and Testing",
-  role: "Tester (Freelance)",
+  title: "Synk (browser 3D engine)",
+  role: "QA Tester (unpaid)",
   date: "Sept. 2026 - Nov. 2026",
   location: "Remote",
-  tech: "Functional and exploratory testing, bug reporting, WebGL",
+  tech: "WebGL",
   bullets: (
-    "Ran QA testing for Synk, a browser-based 3D engine.",
-    "During the last month of the semester, tested a range of classmates' projects: functional and exploratory testing, and bug reports for them to fix.",
+    "Functional and exploratory testing, with defect reports.",
   )
 )
 
-#section("Open-Source Projects")
+#section("Projects")
 
 #item(
   title: "StackHelx",
   role: "Creator",
   date: "2026",
   location: "github.com/helx-systems/StackHelx",
-  tech: "Python, FastAPI, Starlette, Vanilla JS, MCP",
+  tech: "Python, FastAPI, MCP",
   bullets: (
-    "Built and published on PyPI a local dev environment orchestrator: one config file and shx up assigns free ports and starts Docker, backend and frontend, with a reverse proxy, a web console and an MCP server for agents.",
-    "450+ automated tests, validated with mutation testing; CI runs them on Linux, macOS and Windows.",
+    "Local dev environment orchestrator published on PyPI. One config file and shx up assign free ports and start Docker, backend and frontend, with a reverse proxy, a web console and an MCP server.",
+    "450+ tests; CI runs them on Linux, macOS and Windows.",
+  )
+)
+
+#item(
+  title: "SentiHelx",
+  role: "Creator",
+  date: "2026",
+  location: "release in progress",
+  tech: "Rust, MCP",
+  bullets: (
+    "Local security scanner for web apps you own, as a CLI and an MCP server. It only scans targets the user marked as their own, asks a human first and redacts credentials from output and reports. Severity comes from a catalog, not the LLM.",
+    "500+ tests, with mutation testing on authorization and credential handling.",
   )
 )
 
@@ -67,33 +76,20 @@ Software Development Technology student at ITM. I build developer tools by direc
   location: "github.com/helx-systems/OrqueHelx",
   tech: "Python, Hermes Agent",
   bullets: (
-    "Hermes Agent plugin that lets a model send subagents to the user's own subscriptions (Claude, Codex, Antigravity); the model picks a route per call and the plugin never switches provider on its own.",
-    "Listed in the Hermes Agent plugin catalog in NousResearch's repository (community tier). Tested against a real Hermes. Latest release: v0.3.0.",
-  )
-)
-
-#item(
-  title: "OptiHelx",
-  role: "Creator",
-  date: "2026",
-  location: "github.com/helx-systems/OptiHelx",
-  tech: "Node.js, React, Tauri, Electron",
-  bullets: (
-    "Windows maintenance and optimization suite: disk cleanup, startup programs, services, privacy and updates. Runs as a desktop app or in the browser, with no cloud and no telemetry.",
-    "Every module scans first without changing anything; destructive actions can be previewed with a dry run, and every applied change is logged so it can be undone.",
+    "Plugin that lets a model delegate subagents to the user's own subscriptions (Claude, Codex, Antigravity); the model picks the route on each call.",
+    "Listed in the Hermes Agent plugin catalog (NousResearch, community tier). Tested against a real Hermes. v0.3.0.",
   )
 )
 
 #section("Certifications")
 - *AI*: Claude Code 101, AI Fluency: Framework & Foundations *(Anthropic)*.
-- *Cybersecurity*: Fortinet Certified Fundamentals (FCF), NSE 1, NSE 2 *(valid through May 2028)*.
-- *Programming*: Python Essentials 1 & 2 *(Cisco Networking Academy)*.
+- *Cybersecurity*: Fortinet Certified Fundamentals (FCF), NSE 1, NSE 2.
 
 #section("Education")
 #item(
   title: "Institución Universitaria ITM",
   role: "Software Development Technology",
-  date: "In progress",
+  date: "6th semester; expected graduation 2027",
   location: "Medellín, Colombia",
   bullets: ()
 )
