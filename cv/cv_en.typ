@@ -73,14 +73,14 @@ Software Development Technology student at ITM. I build developer tools by direc
 )
 
 #item(
-  title: "LuckHelx",
+  title: "OptiHelx",
   role: "Creator",
   date: "2026",
-  location: "github.com/helx-systems/LuckHelx",
-  tech: "Next.js, Electron, SQLite, DeepSeek API",
+  location: "github.com/helx-systems/OptiHelx",
+  tech: "Node.js, React, Tauri, Electron",
   bullets: (
-    "Built a local desktop app where an LLM rates each task and the earned XP buys rewards the user defines; no accounts and no cloud backend.",
-    "Stored XP as integer hundredths with atomic, SQL-guarded updates so balances cannot go negative or double-spend, and clamped LLM ratings to 1-200 XP before they touch the balance. Covered by automated tests.",
+    "Windows maintenance and optimization suite: disk cleanup, startup programs, services, privacy and updates. Runs as a desktop app or in the browser, with no cloud and no telemetry.",
+    "Every module scans first without changing anything; destructive actions can be previewed with a dry run, and every applied change is logged so it can be undone.",
   )
 )
 

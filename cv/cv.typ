@@ -73,14 +73,14 @@ Estudiante de Tecnología en Desarrollo de Software en el ITM. Construyo herrami
 )
 
 #item(
-  title: "LuckHelx",
+  title: "OptiHelx",
   role: "Autor",
   date: "2026",
-  location: "github.com/helx-systems/LuckHelx",
-  tech: "Next.js, Electron, SQLite, DeepSeek API",
+  location: "github.com/helx-systems/OptiHelx",
+  tech: "Node.js, React, Tauri, Electron",
   bullets: (
-    "Construí una app de escritorio local donde un LLM califica cada tarea y la XP ganada compra premios que define el usuario; sin cuentas ni backend en la nube.",
-    "Guardé la XP en centésimas enteras con actualizaciones atómicas protegidas en SQL, para que el saldo no quede negativo ni se gaste dos veces, y acoté la calificación del LLM a 1-200 XP antes de tocar el saldo. Cubierto con pruebas automáticas.",
+    "Suite de mantenimiento y optimización para Windows: limpieza de disco, programas de inicio, servicios, privacidad y actualizaciones. Corre como app de escritorio o en el navegador, sin nube ni telemetría.",
+    "Cada módulo escanea primero sin cambiar nada; las acciones destructivas se pueden simular antes (dry-run) y cada cambio aplicado queda registrado para revertirlo.",
   )
 )
 
