@@ -11,14 +11,14 @@
 )
 
 #section("Summary")
-Software developer in Medellín, studying Software Development Technology at ITM. I build full-stack apps and developer tools: contract work on a client's booking platform, and open-source tools published on PyPI and GitHub. I write acceptance criteria before the code and verify my work with tests.
+Software Development Technology student at ITM. I build developer tools by directing AI agents from several providers. I decide what gets built and verify that it works: specs and acceptance criteria, tasks sized so they can be tested, automated tests checked with mutation testing, and cross-review between agents. Projects published on PyPI and in the Hermes Agent plugin catalog.
 
-#section("Technical Skills")
-- *Languages*: Python, TypeScript, JavaScript, SQL, Bash.
-- *Backend & Apps*: FastAPI, Node.js, Express, React, Next.js, Astro, Electron.
-- *Data*: PostgreSQL, SQLite, Prisma, Drizzle.
-- *Spoken languages*: Spanish (native), English (B2).
-- *Tooling*: Docker, Linux, Git, GitHub Actions, Vitest, pytest, Claude Code, Model Context Protocol (MCP).
+#section("Skills")
+- *Method*: specs before code, acceptance criteria, automated tests validated with mutation testing, every change reviewed by a different agent than the one that wrote it, and my own documented working framework.
+- *Projects in*: Python, TypeScript and Rust.
+- *Studying*: system design and software architecture.
+- *Tooling*: Git, GitHub, GitHub Actions, Model Context Protocol (MCP).
+- *Spoken languages*: Spanish (native), English (C1).
 
 #section("Experience")
 
@@ -27,10 +27,10 @@ Software developer in Medellín, studying Software Development Technology at ITM
   role: "Full-Stack Developer (Contract)",
   date: "July 2026 - August 2026",
   location: "Medellín, Colombia (Remote)",
-  tech: "React, TypeScript, Express, PostgreSQL, Prisma, Docker",
+  tech: "React, TypeScript, Express, PostgreSQL",
   bullets: (
-    "Fixed, optimized and extended the booking platform of a nail spa: booking by service, date and manicurist, a client portal and an admin panel, with no overlapping appointments in PostgreSQL. 32 PRs merged in 5 weeks.",
-    "Hardened access control for 4 roles (owner, admin, manicurist, client) with JWT, bcrypt and rate limiting, and fixed the 10 findings of a Strix pentest, 2 of them critical.",
+    "Took over a nail spa's booking platform half-built and full of visual and security bugs. With AI agents I ran the whole cycle: planning, design, frontend, backend and QA.",
+    "Restructured it and added booking by service, date and manicurist, a client portal and an admin panel. Hardened role-based access control and fixed the findings of a pentest. Every change had to pass tests and a second agent's review before it went in.",
   )
 )
 
@@ -56,7 +56,7 @@ Software developer in Medellín, studying Software Development Technology at ITM
   tech: "Python, FastAPI, Starlette, Vanilla JS, MCP",
   bullets: (
     "Built and published on PyPI a local dev environment orchestrator: one config file and shx up assigns free ports and starts Docker, backend and frontend, with a reverse proxy, a web console and an MCP server for agents.",
-    "Wrote 450+ pytest tests and validated them with mutation testing (cosmic-ray); CI runs them on Linux, macOS and Windows.",
+    "450+ automated tests, validated with mutation testing; CI runs them on Linux, macOS and Windows.",
   )
 )
 
@@ -65,10 +65,10 @@ Software developer in Medellín, studying Software Development Technology at ITM
   role: "Creator",
   date: "2026",
   location: "github.com/helx-systems/OrqueHelx",
-  tech: "Python, Hermes Agent, pytest",
+  tech: "Python, Hermes Agent",
   bullets: (
-    "Built a Hermes Agent plugin that lets a model send subagents to the user's own subscriptions (Claude, Codex, Antigravity); the model picks a route per call and the plugin never switches provider on its own.",
-    "Listed in the Hermes Agent plugin catalog in NousResearch's repository (community tier). Tested with pytest against a real Hermes. Latest release: v0.3.0.",
+    "Hermes Agent plugin that lets a model send subagents to the user's own subscriptions (Claude, Codex, Antigravity); the model picks a route per call and the plugin never switches provider on its own.",
+    "Listed in the Hermes Agent plugin catalog in NousResearch's repository (community tier). Tested against a real Hermes. Latest release: v0.3.0.",
   )
 )
 
@@ -77,16 +77,16 @@ Software developer in Medellín, studying Software Development Technology at ITM
   role: "Creator",
   date: "2026",
   location: "github.com/helx-systems/LuckHelx",
-  tech: "Next.js, Electron, SQLite, DeepSeek API, Vitest",
+  tech: "Next.js, Electron, SQLite, DeepSeek API",
   bullets: (
     "Built a local desktop app where an LLM rates each task and the earned XP buys rewards the user defines; no accounts and no cloud backend.",
-    "Stored XP as integer hundredths with atomic, SQL-guarded updates so balances cannot go negative or double-spend, and clamped LLM ratings to 1-200 XP before they touch the balance. Covered by Vitest tests.",
+    "Stored XP as integer hundredths with atomic, SQL-guarded updates so balances cannot go negative or double-spend, and clamped LLM ratings to 1-200 XP before they touch the balance. Covered by automated tests.",
   )
 )
 
 #section("Certifications")
+- *AI*: Claude Code 101, AI Fluency: Framework & Foundations *(Anthropic)*.
 - *Cybersecurity*: Fortinet Certified Fundamentals (FCF), NSE 1, NSE 2 *(valid through May 2028)*.
-- *AI tooling*: Claude Code 101, AI Fluency: Framework & Foundations *(Anthropic)*.
 - *Programming*: Python Essentials 1 & 2 *(Cisco Networking Academy)*.
 
 #section("Education")
